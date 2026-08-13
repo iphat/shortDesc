@@ -1,4 +1,4 @@
-#How Axios work
+# This is how Axios work
 
 Axios POST syntax
 
