@@ -1,4 +1,6 @@
-#Axios POST syntax
+#How Axios work
+
+Axios POST syntax
 
 The basic syntax is:
 
