@@ -18,3 +18,10 @@ So in my case:
 
 
 In short: axios.post(URL, data) sends "data" to the specified backend "URL".
+
+
+GET     → axios.get(URL)
+POST    → axios.post(URL, data)
+PUT     → axios.put(URL, data)
+PATCH   → axios.patch(URL, data)
+DELETE  → axios.delete(URL)
