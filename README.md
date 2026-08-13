@@ -17,4 +17,4 @@ So in my case:
     )
 
 
-In short: axios.post(URL, data) sends data to the specified backend URL.
+In short: axios.post(URL, data) sends "data" to the specified backend "URL".
