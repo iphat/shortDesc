@@ -6,18 +6,28 @@ The basic syntax is:
 
     axios.post(URL, DATA)
 
+OR
 
-So in my case:
-
+   
      axios.post(
+       URL,
+       REQUEST_BODY,
+      CONFIGURATION
+    );    
+
+    
+   axios.post(
        ↓
     URL → "http://localhost:3000/api/auth/register"
        ↓
-    DATA → { username, email, password }
+    DATA → { username, email, password },withCredentials, headers, timeout, etc.
+
+
+So in my case:
     )
 
 
-In short: axios.post(URL, data) sends "data" to the specified backend "URL".
+In short: axios.post(URL, data) sends "data" to the specified backend "URL"  
 
 # In all 
 
