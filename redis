@@ -1,0 +1,5 @@
+website Link - https://cloud.redis.io/
+
+step1- create a database here
+step2- click on "view connection details" 
+step3- copy the environment variables string from "Redis SDK clients"
