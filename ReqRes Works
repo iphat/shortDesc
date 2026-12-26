@@ -1,5 +1,6 @@
 
 1. Frontend – Sending the request
+
 axios.post("/api/register", {
   username: "Iphat",
   email: "test@gmail.com"
@@ -19,6 +20,7 @@ Here:
 - req.body contains the data sent by the frontend.
 - We destructure username and email from req.body.
 3. What actually happens?
+
 Frontend sends
 {
   username: "Iphat",
@@ -29,6 +31,7 @@ Frontend sends
 HTTP POST Request
 
 Backend receives
+
 req.body = {
   username: "Iphat",
   email: "test@gmail.com"
