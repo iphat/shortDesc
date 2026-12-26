@@ -1,1 +1,56 @@
 
+1. Frontend – Sending the request
+axios.post("/api/register", {
+  username: "Iphat",
+  email: "test@gmail.com"
+});
+
+
+Here:
+- axios.post() sends an HTTP POST request.
+- The object contains the data.
+- The data travels from React (frontend) to Express (backend).
+2. Backend – Receiving the request
+const { username, email } = req.body;
+
+
+Here:
+- req is the request object provided by Express.
+- req.body contains the data sent by the frontend.
+- We destructure username and email from req.body.
+3. What actually happens?
+Frontend sends
+{
+  username: "Iphat",
+  email: "test@gmail.com"
+}
+
+
+HTTP POST Request
+
+Backend receives
+req.body = {
+  username: "Iphat",
+  email: "test@gmail.com"
+}
+
+
+Extract data
+const { username, email } = req.body;
+
+
+username = "Iphat"
+
+email = "test@gmail.com"
+
+
+One important thing: Add this middleware before your routes:
+app.use(express.json());
+
+
+It allows Express to parse incoming JSON data into req.body.
+
+Remember:
+- Frontend: Sends data.
+- Backend: Receives data through req.body.
+- Backend: Sends response through res.
